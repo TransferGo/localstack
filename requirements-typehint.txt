@@ -122,7 +122,7 @@ cython==3.2.4
     # via localstack-core
 decorator==5.2.1
     # via jsonpath-rw
-deepdiff==8.6.1
+deepdiff==8.6.2
     # via localstack-snapshot
 deptry==0.24.0
     # via localstack-core
@@ -551,7 +551,7 @@ publication==0.0.3
     #   jsii
 py-partiql-parser==0.6.3
     # via moto-ext
-pyasn1==0.6.2
+pyasn1==0.6.3
     # via rsa
 pycparser==3.0
     # via cffi
@@ -568,7 +568,7 @@ pygments==2.19.2
     #   rich
 pymongo==4.16.0
     # via localstack-core
-pyopenssl==25.3.0
+pyopenssl==26.0.0
     # via
     #   localstack-core
     #   localstack-twisted

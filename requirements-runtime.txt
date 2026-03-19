@@ -241,7 +241,7 @@ psutil==7.2.2
     #   localstack-core (pyproject.toml)
 py-partiql-parser==0.6.3
     # via moto-ext
-pyasn1==0.6.2
+pyasn1==0.6.3
     # via rsa
 pycparser==3.0
     # via cffi
@@ -255,7 +255,7 @@ pygments==2.19.2
     # via rich
 pymongo==4.16.0
     # via localstack-core (pyproject.toml)
-pyopenssl==25.3.0
+pyopenssl==26.0.0
     # via
     #   localstack-core
     #   localstack-core (pyproject.toml)
